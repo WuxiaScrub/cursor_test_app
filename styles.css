@@ -104,7 +104,7 @@ body {
 
 .dice {
   position: absolute;
-  top: 2rem;
+  top: 5rem;
   right: 6vw;
   width: 5.50rem;
   height: 5.50rem;
@@ -147,7 +147,7 @@ body {
   aspect-ratio: 1 / 1;
   border-radius: 16px;
   padding: 0.3rem 0.24rem 0.24rem;
-  width: 106px;
+  width: 76px;
   justify-self: center;
   cursor: pointer;
   display: flex;
@@ -178,7 +178,7 @@ body {
 
 .tile__label {
   font-family: "Marcellus", "Times New Roman", serif;
-  font-size: 0.72rem;
+  font-size: 0.62rem;
   letter-spacing: 0.06em;
   text-transform: uppercase;
   line-height: 1.2;
@@ -187,12 +187,12 @@ body {
 }
 
 .tile__order {
-  font-size: 0.7rem;
+  font-size: 0.6rem;
   opacity: 0.9;
 }
 
 .tile__category {
-  font-size: 0.7rem;
+  font-size: 0.5rem;
   letter-spacing: 0.08em;
   text-transform: uppercase;
   opacity: 0.82;
@@ -206,11 +206,11 @@ body {
 }
 
 .tile__icon {
-  font-size: 0.9rem;
+  font-size: 0.8rem;
 }
 
 .tile__arrow {
-  font-size: 0.9rem;
+  font-size: 0.5rem;
   color: #5c3515;
 }
 
@@ -219,7 +219,7 @@ body {
 .tile--dir-left::after,
 .tile--row-end::after {
   position: absolute;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   color: #5c3515;
   line-height: 1;
   pointer-events: none;
@@ -310,11 +310,11 @@ body {
 }
 
 .card-stack {
-  width: 180px;
-  height: 180px;
-  position: fixed;
-  bottom: 5rem;
-  right: 11rem;
+  width: 85px;
+  height: 85px;
+  position: absolute;
+  top: 5.15rem;
+  right: 12rem;
   z-index: 10;
   background: url("images/horse.png") center/cover no-repeat;
   border-radius: 12px;
@@ -344,24 +344,24 @@ body {
 
   color: white;               /* text color */
   font-weight: bold;          /* bold text */
-  font-size: 2rem;            /* adjust as needed */
+  font-size: 1.5rem;            /* adjust as needed */
 }
 
 
 .player-token.red {
   background-color: red;
-  left: 50px;
-  top: 50px;
+  left: 20px;
+  top: 40px;
 }
 
 .player-token.green {
   background-color: green;
-  left: 100px;
-  top: 50px;
+  left: 20px;
+  top: 80px;
 }
 
 #music-toggle {
-  position: fixed;
+  position: absolute;
   top: 1rem;
   right: 1rem;
   padding: 0.5rem 0.9rem;
@@ -503,7 +503,7 @@ body {
   }
 
   .tile__label {
-    font-size: 0.68rem;
+    font-size: 0.72rem;
   }
 
   .tile__order {
