@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Old Testament Journey Board Game</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Crimson+Pro:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero__overlay"></div>
+      <div class="hero__content">
+        <h1 class="hero__title">Journey Through the Old Testament</h1>
+        <p class="hero__subtitle">
+          Follow the path from <span>Genesis</span> to <span>Malachi</span>. Click each book-tile to reveal its question.
+        </p>
+      </div>
+      <button class="dice" id="dice-button" type="button" aria-label="Roll the dice">
+        <span class="dice__value" id="dice-value">🎲</span>
+      </button>
+    </header>
+
+    <main class="main">
+      <section class="board" aria-label="Old Testament Books Path">
+        <div class="board__background"></div>
+        <div class="board__tiles" id="board-tiles">
+          <!-- Tiles injected by JavaScript -->
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>The Old Testament points to Jesus.</p>
+    </footer>
+  </div>
+
+  <!-- Modal for questions -->
+  <div class="modal" id="question-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="document">
+      <button class="modal__close" type="button" aria-label="Close question" data-modal-close>&times;</button>
+      <h2 class="modal__title" id="modal-book-title">Book Title</h2>
+      <p class="modal__meta" id="modal-book-order"></p>
+      <div class="modal__body">
+        <p id="modal-question-text">
+          Placeholder question for this book will go here.
+        </p>
+        <p class="modal__hint" id="modal-hint-text">
+		  <!-- default placeholder -->
+		</p>
+
+      </div>
+    </div>
+  </div>
+
+<div class="player-token red" id="player-red" tabindex="0" aria-label="Red player token">1</div>
+<div class="player-token green" id="player-green" tabindex="0" aria-label="Green player token">2</div>
+<div id="movement-card-stack" class="card-stack"></div>
+<!-- Movement Card Modal -->
+<div class="modal" id="movement-modal" aria-hidden="true" role="dialog" aria-modal="true">
+  <div class="modal__backdrop" data-movement-close></div>
+  <div class="modal__dialog" role="document">
+    <button class="modal__close" type="button" aria-label="Close movement card" data-movement-close>&times;</button>
+    <h2 class="modal__title">Movement Card</h2>
+    <p class="modal__body" id="movement-modal-text">
+      <!-- Movement instruction will appear here -->
+    </p>
+  </div>
+</div>
+
+
+<button id="music-toggle" type="button">🔊 Play Music</button>
+  <script src="script.js"></script>
+</body>
+</html>
+
